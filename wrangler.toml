@@ -1,0 +1,22 @@
+name = "patient-api"
+
+main = "src/index.ts"
+
+compatibility_date = "2024-12-05"
+
+compatibility_flags = ["nodejs_compat"]
+
+# D1 database binding. After you run `wrangler d1 create patient-db`,
+# copy the printed database_id into the field below.
+
+[[d1_databases]]
+
+binding = "DB"
+
+database_name = "patient-db"
+
+database_id = "bd272bfe-26e8-4f77-9ab7-80eb5a2dc041"
+
+[observability]
+
+enabled = true
